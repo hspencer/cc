@@ -2,6 +2,8 @@
 
 ## Designing Generative Tools for Professional AAC Practice
 
+> Versión en castellano (traducción automática): [Hacer visible la construcción de pictogramas](hacer-visible-la-construccion-de-pictogramas.md)
+
 Doctoral Research Proposal — Confirmation of Candidature  
 Herbert Spencer González · PhD in Design, Auckland University of Technology  
 Supervisors: Dr Marcos Steagall, Dr Ivana Nakarada-Kordic · Advisor: Dr Welby Ings  
@@ -25,10 +27,14 @@ Creating and maintaining these systems is a shared professional responsibility. 
 
 The research centres on this professional work — how AAC professionals make decisions about pictogram meaning, depiction, and adaptation when existing libraries fail to cover the specific, often situated vocabulary required for home-based routines, safety instructions, and self-directed activities (Figure 1).
 
-<figure align="center" id="figure-1">
+<br>
+
+<div align="center" id="figure-1">
   <img src="images/drp/figure-01.jpeg" alt="Categories of AAC systems and their selection methods" width="100%">
-  <figcaption><sub><b>Figure 1.</b> Categories of AAC systems and their selection methods. This research concentrates on high-tech, pictogram-based systems (highlighted in purple). Source: Author.</sub></figcaption>
-</figure>
+  <p><sub><b>Figure 1.</b> Categories of AAC systems and their selection methods. This research concentrates on high-tech, pictogram-based systems (highlighted in purple). Source: Author.</sub></p>
+</div>
+
+<br>
 
 AAC professionals rely on curated pictographic libraries — such as the open-access ARASAAC (Palao & Gobierno de Aragón, 2013) or the proprietary PCS Boardmaker set (Johnson & Watt, 1987) — which provide standardised, pre-validated resources. These libraries are limited: concepts are missing, pictograms are too generic, or cultural variants are unavailable. The pictograms required to support the transition to independent living are personal and context-specific, rarely found in generic sets (Yorkston et al., 1988), and keeping them current with a young person’s changing routines demands continuous adaptation that professionals handle without dedicated tools.
 
@@ -61,10 +67,14 @@ Second, this research intervenes at a formative moment. Interviews with Chilean 
 
 Third, this research belongs to a discipline uniquely equipped to address it. Between communicative intent and pictographic representation lies an unmapped space of decisions: what to show, what to omit, how abstract to be, how to balance recognisability with visual economy. That space lies beyond pure specification; it requires exploration and judgement. Professionals enact this intuitively. Design research clarifies the process without dictating it, enabling professional judgment to be exercised, observed, and improved. This work belongs in Design because it centres on the creative act through which abstract communicative needs take visual form.
 
-<figure align="center" id="figure-2">
+<br>
+
+<div align="center" id="figure-2">
   <img src="images/drp/figure-02.png" alt="Left: ARASAAC pictogram “Peluquería” (Sergio Palao / Government of Aragon, CC BY-NC-SA 4.0)" width="70%">
-  <figcaption><sub><b>Figure 2.</b> Left: ARASAAC pictogram “Peluquería” (Sergio Palao / Government of Aragon, CC BY-NC-SA 4.0). Right: AIGA/DOT public information pictogram for Hairdresser Services (American Institute of Graphic Arts [AIGA], 1974/2017, public domain). The ARASAAC pictogram uses a narrative scene with contextual detail and a childlike figure; the AIGA/DOT system reduces the concept to essential objects and a neutral adult form. For adolescents transitioning to independent living, this difference has direct implications for dignity, appropriateness, and willingness to use the communication system (Zisk & Dalton, 2019).</sub></figcaption>
-</figure>
+  <p><sub><b>Figure 2.</b> Left: ARASAAC pictogram “Peluquería” (Sergio Palao / Government of Aragon, CC BY-NC-SA 4.0). Right: AIGA/DOT public information pictogram for Hairdresser Services (American Institute of Graphic Arts [AIGA], 1974/2017, public domain). The ARASAAC pictogram uses a narrative scene with contextual detail and a childlike figure; the AIGA/DOT system reduces the concept to essential objects and a neutral adult form. For adolescents transitioning to independent living, this difference has direct implications for dignity, appropriateness, and willingness to use the communication system (Zisk & Dalton, 2019).</sub></p>
+</div>
+
+<br>
 
 Fourth, this research draws on a disciplinary tradition that has not yet been applied to the AAC pictogram problem. The dominant pictogram libraries did not emerge from information design but from clinical and educational contexts where functional adequacy took precedence over visual quality, systemic coherence, or age-appropriateness. The result is an aesthetic calibrated for young children, applied without adjustment to adolescents and adults. For a young autistic individual navigating the transition to independent living, communication materials that appear childlike carry a cost to dignity, identity, and willingness to use the system (Batorowicz et al., 2025). Information design has long addressed problems of legibility, age-appropriateness, and systemic consistency at scale; this project brings that inheritance into AAC professional practice (Figure 2).
 
@@ -108,10 +118,14 @@ The dominant open Spanish-language pictogram resource is ARASAAC (Palao & Gobier
 
 The transition to independent living for autistic adolescents sharpens these limitations. The Drexel National Autism Indicators Report (Roux et al., 2015) found approximately 26% of young adults on the autism spectrum received no services after high school — the transition cliff, where communicative demands increase precisely as institutional supports decline. Household tasks, vocational participation, public services, and self-advocacy each require pictograms that are specific, locally relevant, and routinely absent from standard libraries. Yu et al. (2024) describe just-in-time programming as the professional response: rapid preparation of communication materials in direct response to emerging needs. Timeliness matters because vocabulary needs arise in the moment, while speed intensifies the demands on professional judgement.
 
-<figure align="center" id="figure-3">
-  <img src="images/drp/figure-03.png" alt="The pictogram authoring lifecycle as a shared professional workflow" width="70%" style='border: 2em solid white'>
-  <figcaption><sub><b>Figure 3.</b> The pictogram authoring lifecycle as a shared professional workflow. Six stages form a recurring, non-linear cycle; the loop between adjust and validate reflects iterative revision before documentation and implementation. Dot colours indicate which professionals participate at each stage; responsibilities overlap across the cycle. Caregivers are positioned as the persistent context within which communicative needs arise. Adapted from Beukelman and Light (2020).</sub></figcaption>
-</figure>
+<br>
+
+<div align="center" id="figure-3">
+  <img src="images/drp/figure-03.png" alt="The pictogram authoring lifecycle as a shared professional workflow" width="53%">
+  <p><sub><b>Figure 3.</b> The pictogram authoring lifecycle as a shared professional workflow. Six stages form a recurring, non-linear cycle; the loop between adjust and validate reflects iterative revision before documentation and implementation. Dot colours indicate which professionals participate at each stage; responsibilities overlap across the cycle. Caregivers are positioned as the persistent context within which communicative needs arise. Adapted from Beukelman and Light (2020).</sub></p>
+</div>
+
+<br>
 
 Documentation is a further dimension often underestimated. Pictogram production is a cycle of proposing, checking, revising, and validating under time and accountability constraints. Professionals need to explain why a particular pictogram exists, when it should be used, and how it differs from related pictograms — knowledge shared across caregivers, taught to family members, and reused across contexts. A pictogram lacking documented rationale is harder to maintain and easier to misapply (Tönsing et al., 2023). The practical infrastructure for this documentation is absent from current professional workflows — a gap this project positions as a design problem.
 
@@ -121,10 +135,14 @@ Interest in generative support for AAC has grown in response to the practical pr
 
 A first family treats generation as retrieval and recombination: systems that receive a word or phrase and return pictograms from an existing library, assembled into sequenced strips (Figure 4). This preserves established visual conventions — important when materials must be consistent with what a person has already learned (Cabello et al., 2018; Schwab et al., 2020). Its limitation is structural: the system can produce only what the library already contains.
 
-<figure align="center" id="figure-4">
-  <img src="images/drp/figure-04.png" alt="Example of a retrieval-based output: three ARASAAC pictograms assembled from library to represent “Cut my hair” (DictaPi" width="70%">
-  <figcaption><sub><b>Figure 4.</b> Example of a retrieval-based output: three ARASAAC pictograms assembled from library to represent “Cut my hair” (DictaPicto App, Fundación Orange, Spain). The sequential assembly mirrors written syntax, treating pictograms as lexical substitutes within a visual sentence.</sub></figcaption>
-</figure>
+<br>
+
+<div align="center" id="figure-4">
+  <img src="images/drp/figure-04.png" alt="Example of a retrieval-based output: three ARASAAC pictograms assembled from library to represent “Cut my hair” (DictaPi" width="53%">
+  <p><sub><b>Figure 4.</b> Example of a retrieval-based output: three ARASAAC pictograms assembled from library to represent “Cut my hair” (DictaPicto App, Fundación Orange, Spain). The sequential assembly mirrors written syntax, treating pictograms as lexical substitutes within a visual sentence.</sub></p>
+</div>
+
+<br>
 
 A second family, predictive sequencing, addresses message composition speed; vocabulary gaps remain unaddressed by this family. Systems such as PictoBERT and PrAACT use neural models to anticipate which pictogram is likely next in a sequence, functioning as autocomplete for pictogram-based communication (Pereira et al., 2022, 2024). Like retrieval, predictive sequencing operates within existing libraries.
 
@@ -132,10 +150,14 @@ A third family moves beyond existing libraries: generative models that produce p
 
 The advance in general-purpose generation sharpens AAC-specific constraints. The primary design question is whether generation can maintain a stable visual style across dozens or hundreds of pictograms so they remain coherent for search, learning, and reuse. Adding visual detail or photographic realism — which generative models do well — can introduce ambiguity or cultural mismatch, where simplicity at small display sizes is a functional requirement (Figure 5).
 
-<figure align="center" id="figure-5">
+<br>
+
+<div align="center" id="figure-5">
   <img src="images/drp/figure-05.png" alt="Three visualisations of the concept cook: left, ARASAAC pictogram Cook (Sergio Palao / Government of Aragón, CC BY-NC-SA" width="70%">
-  <figcaption><sub><b>Figure 5.</b> Three visualisations of the concept cook: left, ARASAAC pictogram Cook (Sergio Palao / Government of Aragón, CC BY-NC-SA), simplified for small-scale legibility; centre, a stylised image from Sora (OpenAI); right, a photorealistic image from Gemini (Google). At thumbnail scale, the ARASAAC pictogram remains more legible than the two generative outputs.</sub></figcaption>
-</figure>
+  <p><sub><b>Figure 5.</b> Three visualisations of the concept cook: left, ARASAAC pictogram Cook (Sergio Palao / Government of Aragón, CC BY-NC-SA), simplified for small-scale legibility; centre, a stylised image from Sora (OpenAI); right, a photorealistic image from Gemini (Google). At thumbnail scale, the ARASAAC pictogram remains more legible than the two generative outputs.</sub></p>
+</div>
+
+<br>
 
 A further gap affects all families: current generative workflows operate through prompting — the user describes what they want, the model produces an output, and the user accepts or rejects it. This offers limited control over communicatively relevant properties and leaves weak traces of professional reasoning. Across the three families, a recurring concern is that generative assistance can produce fluent, plausible outputs of unchanged communication quality. Zastudil et al. (2025) found that AI assistance increased AAC professionals’ confidence while the quality of resulting communication boards remained unchanged — perceived helpfulness diverged from observable quality. Generative tools that reinforce existing visual conventions leave the age-appropriateness problem of Part 1 untouched.
 
@@ -175,10 +197,14 @@ The IDENTIFY cycle, completed between May 2025 and February 2026 under AUTEC app
 
 The EXPERIMENT cycle is already underway through the iterative development of the provotype itself. The provotype versions (Figure 6) represent successive refinements to the technical artefact and to the methodological framework around it that have been carried out by the researcher since the close of the IDENTIFY cycle. The participatory design sessions of the second phase, planned and pending an amendment to AUTEC 25/44, formalise the EXPERIMENT cycle as collective work with professional participants and open the transition into the VALIDATE & REFINE cycle. Early sessions explore alternative representations and controls within the authoring interface; later sessions converge toward refinement against the multidisciplinary quality standards of professional AAC practice, with the provotype advancing toward v(n) across the series. This second phase positions the same community of professionals as co-authors of the tools their practice requires and produces material artefacts (libraries of pictograms with their accompanying audit records) that constitute the corpus for an AP analysis.
 
-<figure align="center" id="figure-6">
+<br>
+
+<div align="center" id="figure-6">
   <img src="images/drp/figure-06.png" alt="The RtD methodology is structured into three overlapping iterative cycles , with the provotype advancing through success" width="100%" style="background-color:white">
-  <figcaption><sub><b>Figure 6.</b> The RtD methodology is structured into three overlapping iterative cycles , with the provotype advancing through successive versions. Divergent arrows (orange) mark phases of exploration where possibilities are opened; convergent arrows (blue) mark phases where options are narrowed and decisions consolidated — a rhythm of opening and closing drawn from Banathy’s dynamics of divergence and convergence (Banathy, 1996).</sub></figcaption>
-</figure>
+  <p><sub><b>Figure 6.</b> The RtD methodology is structured into three overlapping iterative cycles , with the provotype advancing through successive versions. Divergent arrows (orange) mark phases of exploration where possibilities are opened; convergent arrows (blue) mark phases where options are narrowed and decisions consolidated — a rhythm of opening and closing drawn from Banathy’s dynamics of divergence and convergence (Banathy, 1996).</sub></p>
+</div>
+
+<br>
 
 ### The provotype: PICTOS.net
 
@@ -194,7 +220,9 @@ PICTOS.net incorporates an audit logging functionality that records professional
 
 Eight professionals participated as formal research participants across seven recorded interviews conducted in Santiago, Valparaíso and Quilpué between May 2025 and February 2026. Two additional preliminary conversations preceded ethics approval and informed the design of the interview instrument; these are treated as contextual background and remain outside the analytic corpus. The participant profile appears in Table 1.
 
-<figure align="center" id="table-1">
+<br>
+
+<div align="center" id="table-1">
   <table>
     <thead><tr><th>Code</th><th>Anonymised Profile</th><th>Area of Expertise</th><th>Setting</th><th>Years of experience</th></tr></thead>
     <tbody>
@@ -209,8 +237,10 @@ Eight professionals participated as formal research participants across seven re
       <tr><td>T8</td><td>Centre Director</td><td>Special Education</td><td>Public specialist</td><td>25</td></tr>
     </tbody>
   </table>
-  <figcaption><sub><b>Table 1.</b> Participant profiles. SLT = Speech-Language Therapist. D1 and T1 took part in preliminary conversations prior to AUTEC approval (25/44, April 2025); these are contextual background and lie outside the analytic corpus. Formal interviews with both are planned in a subsequent phase, within the ethics pathway scope.</sub></figcaption>
-</figure>
+  <p><sub><b>Table 1.</b> Participant profiles. SLT = Speech-Language Therapist. D1 and T1 took part in preliminary conversations prior to AUTEC approval (25/44, April 2025); these are contextual background and lie outside the analytic corpus. Formal interviews with both are planned in a subsequent phase, within the ethics pathway scope.</sub></p>
+</div>
+
+<br>
 
 Interviews followed a semi-structured guide articulated across six thematic tracks: personal experience with AAC; systems in use; implementation and adaptations made; barriers to adoption and use; a life-cycle perspective; and speculation about future possibilities. The structure provided sufficient consistency across sessions to support comparative analysis while leaving space for participant-led elaboration. The final track, oriented toward speculation about possible futures, opens the prospective dimension that the participatory design sessions of Phase 2 sustain and concretise with the provotype as material.
 
@@ -408,10 +438,14 @@ Zisk, A. H., & Dalton, E. (2019). Augmentative and alternative communication for
 
 Since October 2024, the research has developed along three parallel lines — literature review, empirical engagement with AAC professionals, and iterative development of the provotype — each shaping the others. The convergence is recursive: interview findings reshape the system architecture; system iterations generate new questions for the field; literature insights reorganise both. Figure 7 maps the timeline of activity from October 2024 to April 2026.
 
-<figure align="center" id="figure-7">
+<br>
+
+<div align="center" id="figure-7">
   <a href="https://herbertspencer.net/phd-timeline/"><img src="images/drp/figure-07.png" alt="Research timeline, October 2024–April 2026 — static fallback of the interactive visualisation" width="100%"></a>
-  <figcaption><sub><b>Figure 7.</b> Research timeline, October 2024–April 2026 (static fallback of the interactive visualisation; click the image to open it). Three parallel lines of work converge on PICTOS.net: literature review, empirical fieldwork with Chilean AAC professionals, and iterative design of the provotype. Convergence is recursive: interview findings reshape system architecture; system iterations generate new questions for the field. The interactive, browsable version lives in its own repository at <a href="https://herbertspencer.net/phd-timeline/">herbertspencer.net/phd-timeline</a>.</sub></figcaption>
-</figure>
+  <p><sub><b>Figure 7.</b> Research timeline, October 2024–April 2026 (static fallback of the interactive visualisation; click the image to open it). Three parallel lines of work converge on PICTOS.net: literature review, empirical fieldwork with Chilean AAC professionals, and iterative design of the provotype. Convergence is recursive: interview findings reshape system architecture; system iterations generate new questions for the field. The interactive, browsable version lives in its own repository at <a href="https://herbertspencer.net/phd-timeline/">herbertspencer.net/phd-timeline</a>.</sub></p>
+</div>
+
+<br>
 
 The literature corpus has been extended in recent months to include PD (Bødker et al., 2000; Ehn, 1988), RTA (Braun & Clarke, 2021), AP (Gaver & Bowers, 2012; Bowers, 2012), practice-based research (Candy, 2006; Candy & Edmonds, 2018), and intent-based outcome specification (Nielsen, 2023; Subramonyam et al., 2025).
 
@@ -429,9 +463,13 @@ The IDENTIFY cycle interviews (Figure 6), conducted between May 2025 and Februar
 
 No single theme prescribes this architecture. It emerges from synthesising the five themes through an interaction-design lens, with research-through-design as the method that lets that synthesis be tested in use and refined. The integrative approach involves five key decisions: viewing themes as representing an auditable workflow; treating generative AI as a material whose characteristics — such as variability, opacity, and fluency without guaranteed quality — require deliberate control rather than simply automating professional tasks; identifying distinct control points where professional judgement can be most effectively applied; designing the sequence of invalidation as a structural response to the understanding that no initial attempt is final; and establishing audit logging as a documentation system that transforms manual actions into formal knowledge artefacts. The provotype serves as both the outcome of the IDENTIFY cycle and the main tool for the EXPERIMENT cycle. Its specific architecture (see Figure 8) represents the designer's working hypothesis in the realm of generative AAC pictogram authoring. The current public version of the provotype is available at <a href="https://pictos.net">pictos.net</a>; the forthcoming iteration, which serves as the speculative space staged for the Phase 2 participatory design workshops, is hosted at <a href="https://next.pictos.net">next.pictos.net</a>.
 
-<figure align="center" id="figure-8">
+<br>
+
+<div align="center" id="figure-8">
   <img src="images/drp/figure-08.jpeg" alt="PICTOS.net processing the phrase 'I don't want to get washed'" width="100%">
-  <figcaption><sub><b>Figure 8.</b> PICTOS.net processing the phrase "I don't want to get washed". UNDERSTAND surfaces semantic, pragmatic, and NSM structure as editable representations; COMPOSE exposes the hierarchical element tree and the spatial articulation logic; PRODUCE renders a bitmap and derives the editable vector trace and SVG structure that the professional refines toward the final pictogram.</sub></figcaption>
-</figure>
+  <p><sub><b>Figure 8.</b> PICTOS.net processing the phrase "I don't want to get washed". UNDERSTAND surfaces semantic, pragmatic, and NSM structure as editable representations; COMPOSE exposes the hierarchical element tree and the spatial articulation logic; PRODUCE renders a bitmap and derives the editable vector trace and SVG structure that the professional refines toward the final pictogram.</sub></p>
+</div>
+
+<br>
 
 The next phase brings AAC professionals into sustained engagement with the provotype on real cases from their practice, opening a productive conversation about the situated, pragmatic needs of pictogram authoring and producing the material that the Annotated Portfolios analysis will work with.

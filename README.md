@@ -11,6 +11,7 @@ Working within a constructivist-interpretivist paradigm and Research through Des
 ## Documents
 
 1. **[Doctoral Research Proposal](making-pictogram-construction-visible.md)** — full research proposal text, with figures and references[^1].
+   - **[Versión en castellano](hacer-visible-la-construccion-de-pictogramas.md)** — machine translation into Spanish; the English text remains the reference version.
 2. **[Confirmation of Candidature presentation](https://herbertspencer.net/cc)** — the live reveal.js slide deck (source in [`index.html`](index.html)).
 
 [^1]: The historical first version of the proposal — published under the working title *MediaFranca* — is preserved in the [`v1`](https://github.com/hspencer/cc/tree/v1) branch.

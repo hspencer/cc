@@ -138,7 +138,7 @@ A first family treats generation as retrieval and recombination: systems that re
 <br>
 
 <div align="center" id="figure-4">
-  <img src="images/drp/figure-04.png" alt="Example of a retrieval-based output: three ARASAAC pictograms assembled from library to represent “Cut my hair” (DictaPi" width="53%">
+  <img src="images/drp/figure-04b.png" alt="Example of a retrieval-based output: three ARASAAC pictograms assembled from library to represent “Cut my hair” (DictaPi" width="53%">
   <p><sub><b>Figure 4.</b> Example of a retrieval-based output: three ARASAAC pictograms assembled from library to represent “Cut my hair” (DictaPicto App, Fundación Orange, Spain). The sequential assembly mirrors written syntax, treating pictograms as lexical substitutes within a visual sentence.</sub></p>
 </div>
 

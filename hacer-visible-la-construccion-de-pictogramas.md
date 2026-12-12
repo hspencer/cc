@@ -138,7 +138,7 @@ Una primera familia trata la generación como recuperación y recombinación: si
 <br>
 
 <div align="center" id="figure-4">
-  <img src="images/drp/figure-04.png" alt="Ejemplo de resultado por recuperación: tres pictogramas de ARASAAC tomados de la biblioteca para representar «Cortar mi pelo» (DictaPicto)" width="53%">
+  <img src="images/drp/figure-04b.png" alt="Ejemplo de resultado por recuperación: tres pictogramas de ARASAAC tomados de la biblioteca para representar «Cortar mi pelo» (DictaPicto)" width="53%">
   <p><sub><b>Figura 4.</b> Ejemplo de resultado por recuperación: tres pictogramas de ARASAAC tomados de la biblioteca y ensamblados para representar «Cortar mi pelo» (aplicación DictaPicto, Fundación Orange, España). El ensamblaje secuencial replica la sintaxis escrita y trata los pictogramas como sustitutos léxicos dentro de una oración visual.</sub></p>
 </div>
 
